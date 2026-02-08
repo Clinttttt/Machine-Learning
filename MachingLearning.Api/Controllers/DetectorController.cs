@@ -1,8 +1,8 @@
-﻿using MachingLearning.Api.Services;
+﻿using MachineLearning.Api.Services;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
-namespace MachingLearning.Api.Controllers
+namespace MachineLearning.Api.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

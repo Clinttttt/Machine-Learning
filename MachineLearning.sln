@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36717.8
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MachingLearning.Api", "MachingLearning.Api\MachingLearning.Api.csproj", "{5F9470B9-B0D1-6EA9-1B95-937E9A5FE562}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MachineLearning.Api", "MachingLearning.Api\MachineLearning.Api.csproj", "{5F9470B9-B0D1-6EA9-1B95-937E9A5FE562}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

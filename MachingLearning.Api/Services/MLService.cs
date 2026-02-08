@@ -1,7 +1,7 @@
 ﻿using Microsoft.ML;
 using Microsoft.ML.Data;
 
-namespace MachingLearning.Api.Services
+namespace MachineLearning.Api.Services
 {
 
     public class ModelInput
